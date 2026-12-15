@@ -1,0 +1,67 @@
+{
+  "username": "Revantabiswas",
+  "shortName": "REVANTA",
+  "role": "AI Engineer: agentic systems, LLM evaluation, production AI",
+  "location": "Noida, India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": { "left": 125, "top": 150, "size": 620 },
+  "about": [
+    { "message": "feat: building agentic QA platforms with self-healing tests", "date": "today" },
+    { "message": "learn: LLM evaluation, guardrails and cost control", "date": "this week" },
+    { "message": "release: earned Claude Certified Architect - Foundations", "date": "Nov 2026" },
+    { "message": "init: started B.Tech in AI and Data Science", "date": "2022" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Azure", "icon": "azure" },
+    { "name": "Playwright", "icon": "playwright" },
+    { "name": "PyTorch", "icon": "pytorch" },
+    { "name": "TensorFlow", "icon": "tensorflow" },
+    { "name": "Hugging Face", "icon": "huggingface" },
+    { "name": "LangChain", "icon": "langchain" },
+    { "name": "Claude", "icon": "claude" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    {
+      "name": "Agentic_Research_assistant",
+      "url": "https://github.com/Revantabiswas/Agentic_Research_assistant",
+      "description": "StudyBuddy AI: a CrewAI-powered study companion for tutoring, notes and DSA interview prep.",
+      "language": "Python",
+      "tags": ["CrewAI", "Streamlit", "Agents"]
+    },
+    {
+      "name": "agentic_geospatial",
+      "url": "https://github.com/Revantabiswas/agentic_geospatial",
+      "description": "GeoWorkflow AI Orchestrator: plain-English geospatial workflows planned and run by AI agents.",
+      "language": "Python",
+      "tags": ["Agents", "Streamlit", "Geospatial"]
+    },
+    {
+      "name": "Resturant_rag_streamlit",
+      "url": "https://github.com/Revantabiswas/Resturant_rag_streamlit",
+      "description": "Restaurant AI assistant for reservations and menu questions, built on CrewAI and Groq.",
+      "language": "Python",
+      "tags": ["CrewAI", "Groq", "RAG"]
+    },
+    {
+      "name": "deepseek_pdf_chatbot",
+      "url": "https://github.com/Revantabiswas/deepseek_pdf_chatbot",
+      "description": "Chat with research PDFs using LangChain and local DeepSeek models through Ollama.",
+      "language": "Python",
+      "tags": ["LangChain", "Ollama", "RAG"]
+    }
+  ],
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/revantabiswas", "icon": "linkedin" },
+    { "label": "GitHub", "url": "https://github.com/Revantabiswas", "icon": "github" },
+    { "label": "Email", "url": "mailto:revanta201@gmail.com", "icon": "gmail" }
+  ]
+}

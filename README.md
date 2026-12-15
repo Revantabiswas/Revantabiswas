@@ -1,30 +1,89 @@
-# 💫 About Me:
-👋 Hi there! I'm a third-year BTech student at GGSIPU with a passion for artificial intelligence. 🤖 I'm eager to learn and apply the latest AI technologies to solve real-world problems. 💡<br><br>🔧 I am a keen programmer and musician. 🎶 I have developed several personal projects using Python, Java, and C++. 💻 I'm also a member of the university's AI club 🤖 and the music production club 🎧.<br><br>📚 In my spare time, I enjoy reading, hiking, and spending time with my friends. 🌲 I'm a highly motivated and results-oriented individual. 🏆 I'm confident that I have the skills and drive to succeed in the field of AI. 🚀<br><br>🔍 I am looking for an internship or research opportunity where I can apply my skills and knowledge to make a real impact. 🌟 I am also interested in learning more about the intersection of AI and music. 🎵<br>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg">
+  <img alt="REVANTA: AI Engineer: agentic systems, LLM evaluation, production AI, Noida, India" src="profile/cards/header-light.svg" width="100%">
+</picture>
+</p>
 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg">
+  <img alt="About me as a git log graph" src="profile/cards/about-light.svg" width="100%">
+</picture>
+</p>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/revanta-biswas-43a170191/) 
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg">
+  <img alt="Tech stack tiles" src="profile/cards/stack-light.svg" width="100%">
+</picture>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Revantabiswas&theme=shades-of-purple&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Revantabiswas&theme=shades-of-purple&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Revantabiswas&theme=shades-of-purple&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg">
+  <img alt="GitHub activity towers: commits, pull requests, issues, stars and repositories" src="profile/cards/stats-light.svg" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg">
+  <img alt="Top languages as a 10 by 10 grid" src="profile/cards/languages-light.svg" width="49%">
+</picture>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Revantabiswas&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg">
+  <img alt="Contribution graph with total contributions, current streak and longest streak" src="profile/cards/streak-light.svg" width="100%">
+</picture>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg">
+  <img alt="Projects" src="profile/cards/projects-light.svg" width="100%">
+</picture>
+</p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Revantabiswas&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p>
+<a href="https://github.com/Revantabiswas/Agentic_Research_assistant"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg">
+  <img alt="Agentic_Research_assistant: StudyBuddy AI: a CrewAI-powered study companion for tutoring, notes and DSA interview prep." src="profile/cards/project-1-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/Revantabiswas/agentic_geospatial"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg">
+  <img alt="agentic_geospatial: GeoWorkflow AI Orchestrator: plain-English geospatial workflows planned and run by AI agents." src="profile/cards/project-2-light.svg" width="49%">
+</picture></a>
+</p>
 
-### 😂 Random Dev Meme
-<img src='https://memer-new.vercel.app/' style="height: 400px;"/>
+<p>
+<a href="https://github.com/Revantabiswas/Resturant_rag_streamlit"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg">
+  <img alt="Resturant_rag_streamlit: Restaurant AI assistant for reservations and menu questions, built on CrewAI and Groq." src="profile/cards/project-3-light.svg" width="49%">
+</picture></a>
+<a href="https://github.com/Revantabiswas/deepseek_pdf_chatbot"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg">
+  <img alt="deepseek_pdf_chatbot: Chat with research PDFs using LangChain and local DeepSeek models through Ollama." src="profile/cards/project-4-light.svg" width="49%">
+</picture></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=Revantabiswas&icon=0&color=0)](https://visitcount.itsvg.in)
+<p>
+<a href="https://www.linkedin.com/in/revantabiswas"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg">
+  <img alt="LinkedIn" src="profile/cards/link-1-light.svg" width="23%">
+</picture></a>
+<a href="https://github.com/Revantabiswas"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg">
+  <img alt="GitHub" src="profile/cards/link-2-light.svg" width="23%">
+</picture></a>
+<a href="mailto:revanta201@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg">
+  <img alt="Email" src="profile/cards/link-3-light.svg" width="23%">
+</picture></a>
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg">
+  <img alt="git push origin main: Everything up-to-date" src="profile/cards/footer-light.svg" width="100%">
+</picture>
+</p>
