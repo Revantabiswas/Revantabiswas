@@ -404,6 +404,7 @@ text{font-family:'JB',ui-monospace,Menlo,Consolas,monospace}
 <rect x="856" y="188" width="13" height="13" rx="3" class="g0 a pop d36"/>
 <rect x="872" y="92" width="13" height="13" rx="3" class="g0 a pop d36"/>
 <rect x="872" y="108" width="13" height="13" rx="3" class="g0 a pop d36"/>
+<rect x="872" y="124" width="13" height="13" rx="3" class="g0 a pop d36"/>
 <rect x="56" y="156" width="13" height="13" rx="3" class="g4 ol a lit d0"/>
 <rect x="56" y="172" width="13" height="13" rx="3" class="g4 ol a lit d0"/>
 <rect x="56" y="188" width="13" height="13" rx="3" class="g4 ol a lit d1"/>
@@ -531,7 +532,7 @@ text{font-family:'JB',ui-monospace,Menlo,Consolas,monospace}
 <text x="240" y="234" class="t2" font-size="12">outlined squares: longest streak</text>
 <text x="950" y="96" class="t1 a fade d12" font-size="30" font-weight="700">603</text>
 <text x="950" y="116" class="ac a fade d14" font-size="14" font-weight="700">total contributions</text>
-<text x="950" y="134" class="t2 a fade d16" font-size="12">Dec 21, 2025 - Dec 21, 2026</text>
+<text x="950" y="134" class="t2 a fade d16" font-size="12">Dec 21, 2025 - Dec 22, 2026</text>
 <text x="950" y="168" class="t1 a fade d18" font-size="30" font-weight="700">0 days</text>
 <text x="950" y="188" class="ac a fade d20" font-size="14" font-weight="700">current streak</text>
 <text x="950" y="206" class="t2 a fade d22" font-size="12">no active streak</text>
